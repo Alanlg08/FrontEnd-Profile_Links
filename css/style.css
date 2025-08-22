@@ -1,0 +1,82 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+}
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+body{
+    background-color: #141414;
+}
+
+.contenedor {  
+    background-color: #1f1f1f;
+    border-radius: 1.5rem;
+    text-align: center;
+    width: 80%;
+    padding: 2rem 2rem;
+    margin: 8rem auto 8rem auto;
+}
+
+@media (min-width: 890px) { 
+    .contenedor {  
+        text-align: center;
+        width: 35%;
+        padding: 4rem 4rem;
+        margin: 8rem auto 8rem auto;
+    } 
+}
+
+.card__imagen{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.card__nombre{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 0;
+    font-weight: 600;
+    font-size: 3rem;
+}
+
+.card__ubicacion{
+    color: #c3ff57;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.card__descripcion{
+    color: #b3b3b3;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+.redes{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.redes__boton{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    text-decoration: none;
+
+    background-color: #333;
+    padding: 1.5rem;
+    margin: 1rem 0;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.attribution{
+    color: white;
+}
